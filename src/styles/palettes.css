@@ -1,36 +1,166 @@
 /* 五種配色方案：在 <html> 加上 data-palette="1"～"5" 切換（未設定時維持 shadcn 預設） */
-:root[data-palette='1'] { /* 臨床藍 */
-  --background:#F6F8FB; --foreground:#0F1E33; --card:#FFFFFF; --card-foreground:#0F1E33; --popover:#FFFFFF; --popover-foreground:#0F1E33;
-  --primary:#1E4FA8; --primary-foreground:#FFFFFF; --secondary:#E8EEF7; --secondary-foreground:#0F1E33; --muted:#E8EEF7; --muted-foreground:#52627A;
-  --accent:#E8EEF7; --accent-foreground:#0F1E33; --border:#DCE3EE; --input:#DCE3EE; --ring:#1E4FA8;
-  --chart-1:#1E4FA8; --chart-2:#3FA7D6; --chart-3:#7CC4A4; --chart-4:#F2A541; --chart-5:#8E7CC3;
-  --sidebar:#0F2747; --sidebar-foreground:#E6EDF7; --sidebar-primary:#5AA2FF; --sidebar-primary-foreground:#0F2747; --sidebar-accent:#1B3A63; --sidebar-accent-foreground:#FFFFFF; --sidebar-border:#1B3A63; --sidebar-ring:#5AA2FF;
+:root[data-palette='1'] {
+  /* 臨床藍 */
+  --background: #f6f8fb;
+  --foreground: #0f1e33;
+  --card: #ffffff;
+  --card-foreground: #0f1e33;
+  --popover: #ffffff;
+  --popover-foreground: #0f1e33;
+  --primary: #1e4fa8;
+  --primary-foreground: #ffffff;
+  --secondary: #e8eef7;
+  --secondary-foreground: #0f1e33;
+  --muted: #e8eef7;
+  --muted-foreground: #52627a;
+  --accent: #e8eef7;
+  --accent-foreground: #0f1e33;
+  --border: #dce3ee;
+  --input: #dce3ee;
+  --ring: #1e4fa8;
+  --chart-1: #1e4fa8;
+  --chart-2: #3fa7d6;
+  --chart-3: #7cc4a4;
+  --chart-4: #f2a541;
+  --chart-5: #8e7cc3;
+  --sidebar: #0f2747;
+  --sidebar-foreground: #e6edf7;
+  --sidebar-primary: #5aa2ff;
+  --sidebar-primary-foreground: #0f2747;
+  --sidebar-accent: #1b3a63;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1b3a63;
+  --sidebar-ring: #5aa2ff;
 }
-:root[data-palette='2'] { /* 醫療青綠 */
-  --background:#F5F8F7; --foreground:#10201D; --card:#FFFFFF; --card-foreground:#10201D; --popover:#FFFFFF; --popover-foreground:#10201D;
-  --primary:#0F766E; --primary-foreground:#FFFFFF; --secondary:#E6EFEC; --secondary-foreground:#10201D; --muted:#E6EFEC; --muted-foreground:#4D615C;
-  --accent:#E2F1EE; --accent-foreground:#10201D; --border:#D7E3DF; --input:#D7E3DF; --ring:#0F766E;
-  --chart-1:#0F766E; --chart-2:#2BA39A; --chart-3:#7FC8BD; --chart-4:#E0A43A; --chart-5:#5B6B8C;
-  --sidebar:#FFFFFF; --sidebar-foreground:#10201D; --sidebar-primary:#0F766E; --sidebar-primary-foreground:#FFFFFF; --sidebar-accent:#E2F1EE; --sidebar-accent-foreground:#10201D; --sidebar-border:#D7E3DF; --sidebar-ring:#0F766E;
+:root[data-palette='2'] {
+  /* 醫療青綠 */
+  --background: #f5f8f7;
+  --foreground: #10201d;
+  --card: #ffffff;
+  --card-foreground: #10201d;
+  --popover: #ffffff;
+  --popover-foreground: #10201d;
+  --primary: #0f766e;
+  --primary-foreground: #ffffff;
+  --secondary: #e6efec;
+  --secondary-foreground: #10201d;
+  --muted: #e6efec;
+  --muted-foreground: #4d615c;
+  --accent: #e2f1ee;
+  --accent-foreground: #10201d;
+  --border: #d7e3df;
+  --input: #d7e3df;
+  --ring: #0f766e;
+  --chart-1: #0f766e;
+  --chart-2: #2ba39a;
+  --chart-3: #7fc8bd;
+  --chart-4: #e0a43a;
+  --chart-5: #5b6b8c;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #10201d;
+  --sidebar-primary: #0f766e;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #e2f1ee;
+  --sidebar-accent-foreground: #10201d;
+  --sidebar-border: #d7e3df;
+  --sidebar-ring: #0f766e;
 }
-:root[data-palette='3'] { /* 讀片室暗色 */
-  --background:#0B1220; --foreground:#E5ECF5; --card:#111A2C; --card-foreground:#E5ECF5; --popover:#111A2C; --popover-foreground:#E5ECF5;
-  --primary:#38BDF8; --primary-foreground:#04121F; --secondary:#1A2438; --secondary-foreground:#E5ECF5; --muted:#1A2438; --muted-foreground:#93A3BA;
-  --accent:#1A2438; --accent-foreground:#E5ECF5; --border:#233049; --input:#233049; --ring:#38BDF8;
-  --chart-1:#38BDF8; --chart-2:#A78BFA; --chart-3:#34D399; --chart-4:#FBBF24; --chart-5:#F472B6;
-  --sidebar:#070D18; --sidebar-foreground:#E5ECF5; --sidebar-primary:#38BDF8; --sidebar-primary-foreground:#04121F; --sidebar-accent:#1A2438; --sidebar-accent-foreground:#FFFFFF; --sidebar-border:#1A2438; --sidebar-ring:#38BDF8;
+:root[data-palette='3'] {
+  /* 讀片室暗色 */
+  --background: #0b1220;
+  --foreground: #e5ecf5;
+  --card: #111a2c;
+  --card-foreground: #e5ecf5;
+  --popover: #111a2c;
+  --popover-foreground: #e5ecf5;
+  --primary: #38bdf8;
+  --primary-foreground: #04121f;
+  --secondary: #1a2438;
+  --secondary-foreground: #e5ecf5;
+  --muted: #1a2438;
+  --muted-foreground: #93a3ba;
+  --accent: #1a2438;
+  --accent-foreground: #e5ecf5;
+  --border: #233049;
+  --input: #233049;
+  --ring: #38bdf8;
+  --chart-1: #38bdf8;
+  --chart-2: #a78bfa;
+  --chart-3: #34d399;
+  --chart-4: #fbbf24;
+  --chart-5: #f472b6;
+  --sidebar: #070d18;
+  --sidebar-foreground: #e5ecf5;
+  --sidebar-primary: #38bdf8;
+  --sidebar-primary-foreground: #04121f;
+  --sidebar-accent: #1a2438;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #1a2438;
+  --sidebar-ring: #38bdf8;
 }
-:root[data-palette='4'] { /* 輻射警示 */
-  --background:#FAF8F3; --foreground:#1C1C1E; --card:#FFFFFF; --card-foreground:#1C1C1E; --popover:#FFFFFF; --popover-foreground:#1C1C1E;
-  --primary:#B45309; --primary-foreground:#FFFFFF; --secondary:#F1ECE1; --secondary-foreground:#1C1C1E; --muted:#F1ECE1; --muted-foreground:#5C574D;
-  --accent:#F1ECE1; --accent-foreground:#1C1C1E; --border:#E4DDCE; --input:#E4DDCE; --ring:#B45309;
-  --chart-1:#B45309; --chart-2:#F5B000; --chart-3:#3F4A5A; --chart-4:#7A8CA3; --chart-5:#2F7D6D;
-  --sidebar:#1F2328; --sidebar-foreground:#F3EFE6; --sidebar-primary:#F5B000; --sidebar-primary-foreground:#1F2328; --sidebar-accent:#34393F; --sidebar-accent-foreground:#FFFFFF; --sidebar-border:#34393F; --sidebar-ring:#F5B000;
+:root[data-palette='4'] {
+  /* 輻射警示 */
+  --background: #faf8f3;
+  --foreground: #1c1c1e;
+  --card: #ffffff;
+  --card-foreground: #1c1c1e;
+  --popover: #ffffff;
+  --popover-foreground: #1c1c1e;
+  --primary: #b45309;
+  --primary-foreground: #ffffff;
+  --secondary: #f1ece1;
+  --secondary-foreground: #1c1c1e;
+  --muted: #f1ece1;
+  --muted-foreground: #5c574d;
+  --accent: #f1ece1;
+  --accent-foreground: #1c1c1e;
+  --border: #e4ddce;
+  --input: #e4ddce;
+  --ring: #b45309;
+  --chart-1: #b45309;
+  --chart-2: #f5b000;
+  --chart-3: #3f4a5a;
+  --chart-4: #7a8ca3;
+  --chart-5: #2f7d6d;
+  --sidebar: #1f2328;
+  --sidebar-foreground: #f3efe6;
+  --sidebar-primary: #f5b000;
+  --sidebar-primary-foreground: #1f2328;
+  --sidebar-accent: #34393f;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #34393f;
+  --sidebar-ring: #f5b000;
 }
-:root[data-palette='5'] { /* 靛紫專業 */
-  --background:#F7F7FB; --foreground:#17172B; --card:#FFFFFF; --card-foreground:#17172B; --popover:#FFFFFF; --popover-foreground:#17172B;
-  --primary:#4338CA; --primary-foreground:#FFFFFF; --secondary:#ECECF6; --secondary-foreground:#17172B; --muted:#ECECF6; --muted-foreground:#55566E;
-  --accent:#ECEBFB; --accent-foreground:#17172B; --border:#DEDEEC; --input:#DEDEEC; --ring:#4338CA;
-  --chart-1:#4338CA; --chart-2:#7C73E6; --chart-3:#22A3B8; --chart-4:#E58E3A; --chart-5:#C2417A;
-  --sidebar:#FFFFFF; --sidebar-foreground:#17172B; --sidebar-primary:#4338CA; --sidebar-primary-foreground:#FFFFFF; --sidebar-accent:#ECEBFB; --sidebar-accent-foreground:#17172B; --sidebar-border:#DEDEEC; --sidebar-ring:#4338CA;
+:root[data-palette='5'] {
+  /* 靛紫專業 */
+  --background: #f7f7fb;
+  --foreground: #17172b;
+  --card: #ffffff;
+  --card-foreground: #17172b;
+  --popover: #ffffff;
+  --popover-foreground: #17172b;
+  --primary: #4338ca;
+  --primary-foreground: #ffffff;
+  --secondary: #ececf6;
+  --secondary-foreground: #17172b;
+  --muted: #ececf6;
+  --muted-foreground: #55566e;
+  --accent: #ecebfb;
+  --accent-foreground: #17172b;
+  --border: #dedeec;
+  --input: #dedeec;
+  --ring: #4338ca;
+  --chart-1: #4338ca;
+  --chart-2: #7c73e6;
+  --chart-3: #22a3b8;
+  --chart-4: #e58e3a;
+  --chart-5: #c2417a;
+  --sidebar: #ffffff;
+  --sidebar-foreground: #17172b;
+  --sidebar-primary: #4338ca;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #ecebfb;
+  --sidebar-accent-foreground: #17172b;
+  --sidebar-border: #dedeec;
+  --sidebar-ring: #4338ca;
 }

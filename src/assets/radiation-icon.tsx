@@ -2,7 +2,10 @@ import { type SVGProps } from 'react'
 import { cn } from '@/lib/utils'
 
 /** 放射線（三葉）符號 */
-export function RadiationIcon({ className, ...props }: SVGProps<SVGSVGElement>) {
+export function RadiationIcon({
+  className,
+  ...props
+}: SVGProps<SVGSVGElement>) {
   return (
     <svg
       viewBox='0 0 24 24'
