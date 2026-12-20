@@ -22,12 +22,16 @@ import { Route as authSignInRouteImport } from './routes/(auth)/sign-in'
 import { Route as authOtpRouteImport } from './routes/(auth)/otp'
 import { Route as authForgotPasswordRouteImport } from './routes/(auth)/forgot-password'
 import { Route as AuthenticatedSettingsRouteRouteImport } from './routes/_authenticated/settings/route'
-import { Route as AuthenticatedUsersIndexRouteImport } from './routes/_authenticated/users/index'
-import { Route as AuthenticatedTasksIndexRouteImport } from './routes/_authenticated/tasks/index'
+import { Route as AuthenticatedSimulationIndexRouteImport } from './routes/_authenticated/simulation/index'
 import { Route as AuthenticatedSettingsIndexRouteImport } from './routes/_authenticated/settings/index'
+import { Route as AuthenticatedRotationIndexRouteImport } from './routes/_authenticated/rotation/index'
+import { Route as AuthenticatedResearchIndexRouteImport } from './routes/_authenticated/research/index'
+import { Route as AuthenticatedPgyIndexRouteImport } from './routes/_authenticated/pgy/index'
+import { Route as AuthenticatedPecIndexRouteImport } from './routes/_authenticated/pec/index'
+import { Route as AuthenticatedOsceIndexRouteImport } from './routes/_authenticated/osce/index'
+import { Route as AuthenticatedLinksIndexRouteImport } from './routes/_authenticated/links/index'
 import { Route as AuthenticatedHelpCenterIndexRouteImport } from './routes/_authenticated/help-center/index'
-import { Route as AuthenticatedChatsIndexRouteImport } from './routes/_authenticated/chats/index'
-import { Route as AuthenticatedAppsIndexRouteImport } from './routes/_authenticated/apps/index'
+import { Route as AuthenticatedCccIndexRouteImport } from './routes/_authenticated/ccc/index'
 import { Route as AuthenticatedSettingsNotificationsRouteImport } from './routes/_authenticated/settings/notifications'
 import { Route as AuthenticatedSettingsDisplayRouteImport } from './routes/_authenticated/settings/display'
 import { Route as AuthenticatedSettingsAppearanceRouteImport } from './routes/_authenticated/settings/appearance'
@@ -99,36 +103,59 @@ const AuthenticatedSettingsRouteRoute =
     path: '/settings',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedUsersIndexRoute = AuthenticatedUsersIndexRouteImport.update({
-  id: '/users/',
-  path: '/users/',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedTasksIndexRoute = AuthenticatedTasksIndexRouteImport.update({
-  id: '/tasks/',
-  path: '/tasks/',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
+const AuthenticatedSimulationIndexRoute =
+  AuthenticatedSimulationIndexRouteImport.update({
+    id: '/simulation/',
+    path: '/simulation/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
 const AuthenticatedSettingsIndexRoute =
   AuthenticatedSettingsIndexRouteImport.update({
     id: '/',
     path: '/',
     getParentRoute: () => AuthenticatedSettingsRouteRoute,
   } as any)
+const AuthenticatedRotationIndexRoute =
+  AuthenticatedRotationIndexRouteImport.update({
+    id: '/rotation/',
+    path: '/rotation/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedResearchIndexRoute =
+  AuthenticatedResearchIndexRouteImport.update({
+    id: '/research/',
+    path: '/research/',
+    getParentRoute: () => AuthenticatedRouteRoute,
+  } as any)
+const AuthenticatedPgyIndexRoute = AuthenticatedPgyIndexRouteImport.update({
+  id: '/pgy/',
+  path: '/pgy/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedPecIndexRoute = AuthenticatedPecIndexRouteImport.update({
+  id: '/pec/',
+  path: '/pec/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedOsceIndexRoute = AuthenticatedOsceIndexRouteImport.update({
+  id: '/osce/',
+  path: '/osce/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
+const AuthenticatedLinksIndexRoute = AuthenticatedLinksIndexRouteImport.update({
+  id: '/links/',
+  path: '/links/',
+  getParentRoute: () => AuthenticatedRouteRoute,
+} as any)
 const AuthenticatedHelpCenterIndexRoute =
   AuthenticatedHelpCenterIndexRouteImport.update({
     id: '/help-center/',
     path: '/help-center/',
     getParentRoute: () => AuthenticatedRouteRoute,
   } as any)
-const AuthenticatedChatsIndexRoute = AuthenticatedChatsIndexRouteImport.update({
-  id: '/chats/',
-  path: '/chats/',
-  getParentRoute: () => AuthenticatedRouteRoute,
-} as any)
-const AuthenticatedAppsIndexRoute = AuthenticatedAppsIndexRouteImport.update({
-  id: '/apps/',
-  path: '/apps/',
+const AuthenticatedCccIndexRoute = AuthenticatedCccIndexRouteImport.update({
+  id: '/ccc/',
+  path: '/ccc/',
   getParentRoute: () => AuthenticatedRouteRoute,
 } as any)
 const AuthenticatedSettingsNotificationsRoute =
@@ -180,12 +207,16 @@ export interface FileRoutesByFullPath {
   '/settings/appearance': typeof AuthenticatedSettingsAppearanceRoute
   '/settings/display': typeof AuthenticatedSettingsDisplayRoute
   '/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
-  '/apps/': typeof AuthenticatedAppsIndexRoute
-  '/chats/': typeof AuthenticatedChatsIndexRoute
+  '/ccc/': typeof AuthenticatedCccIndexRoute
   '/help-center/': typeof AuthenticatedHelpCenterIndexRoute
+  '/links/': typeof AuthenticatedLinksIndexRoute
+  '/osce/': typeof AuthenticatedOsceIndexRoute
+  '/pec/': typeof AuthenticatedPecIndexRoute
+  '/pgy/': typeof AuthenticatedPgyIndexRoute
+  '/research/': typeof AuthenticatedResearchIndexRoute
+  '/rotation/': typeof AuthenticatedRotationIndexRoute
   '/settings/': typeof AuthenticatedSettingsIndexRoute
-  '/tasks/': typeof AuthenticatedTasksIndexRoute
-  '/users/': typeof AuthenticatedUsersIndexRoute
+  '/simulation/': typeof AuthenticatedSimulationIndexRoute
 }
 export interface FileRoutesByTo {
   '/forgot-password': typeof authForgotPasswordRoute
@@ -204,12 +235,16 @@ export interface FileRoutesByTo {
   '/settings/appearance': typeof AuthenticatedSettingsAppearanceRoute
   '/settings/display': typeof AuthenticatedSettingsDisplayRoute
   '/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
-  '/apps': typeof AuthenticatedAppsIndexRoute
-  '/chats': typeof AuthenticatedChatsIndexRoute
+  '/ccc': typeof AuthenticatedCccIndexRoute
   '/help-center': typeof AuthenticatedHelpCenterIndexRoute
+  '/links': typeof AuthenticatedLinksIndexRoute
+  '/osce': typeof AuthenticatedOsceIndexRoute
+  '/pec': typeof AuthenticatedPecIndexRoute
+  '/pgy': typeof AuthenticatedPgyIndexRoute
+  '/research': typeof AuthenticatedResearchIndexRoute
+  '/rotation': typeof AuthenticatedRotationIndexRoute
   '/settings': typeof AuthenticatedSettingsIndexRoute
-  '/tasks': typeof AuthenticatedTasksIndexRoute
-  '/users': typeof AuthenticatedUsersIndexRoute
+  '/simulation': typeof AuthenticatedSimulationIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -231,12 +266,16 @@ export interface FileRoutesById {
   '/_authenticated/settings/appearance': typeof AuthenticatedSettingsAppearanceRoute
   '/_authenticated/settings/display': typeof AuthenticatedSettingsDisplayRoute
   '/_authenticated/settings/notifications': typeof AuthenticatedSettingsNotificationsRoute
-  '/_authenticated/apps/': typeof AuthenticatedAppsIndexRoute
-  '/_authenticated/chats/': typeof AuthenticatedChatsIndexRoute
+  '/_authenticated/ccc/': typeof AuthenticatedCccIndexRoute
   '/_authenticated/help-center/': typeof AuthenticatedHelpCenterIndexRoute
+  '/_authenticated/links/': typeof AuthenticatedLinksIndexRoute
+  '/_authenticated/osce/': typeof AuthenticatedOsceIndexRoute
+  '/_authenticated/pec/': typeof AuthenticatedPecIndexRoute
+  '/_authenticated/pgy/': typeof AuthenticatedPgyIndexRoute
+  '/_authenticated/research/': typeof AuthenticatedResearchIndexRoute
+  '/_authenticated/rotation/': typeof AuthenticatedRotationIndexRoute
   '/_authenticated/settings/': typeof AuthenticatedSettingsIndexRoute
-  '/_authenticated/tasks/': typeof AuthenticatedTasksIndexRoute
-  '/_authenticated/users/': typeof AuthenticatedUsersIndexRoute
+  '/_authenticated/simulation/': typeof AuthenticatedSimulationIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -258,12 +297,16 @@ export interface FileRouteTypes {
     | '/settings/appearance'
     | '/settings/display'
     | '/settings/notifications'
-    | '/apps/'
-    | '/chats/'
+    | '/ccc/'
     | '/help-center/'
+    | '/links/'
+    | '/osce/'
+    | '/pec/'
+    | '/pgy/'
+    | '/research/'
+    | '/rotation/'
     | '/settings/'
-    | '/tasks/'
-    | '/users/'
+    | '/simulation/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/forgot-password'
@@ -282,12 +325,16 @@ export interface FileRouteTypes {
     | '/settings/appearance'
     | '/settings/display'
     | '/settings/notifications'
-    | '/apps'
-    | '/chats'
+    | '/ccc'
     | '/help-center'
+    | '/links'
+    | '/osce'
+    | '/pec'
+    | '/pgy'
+    | '/research'
+    | '/rotation'
     | '/settings'
-    | '/tasks'
-    | '/users'
+    | '/simulation'
   id:
     | '__root__'
     | '/_authenticated'
@@ -308,12 +355,16 @@ export interface FileRouteTypes {
     | '/_authenticated/settings/appearance'
     | '/_authenticated/settings/display'
     | '/_authenticated/settings/notifications'
-    | '/_authenticated/apps/'
-    | '/_authenticated/chats/'
+    | '/_authenticated/ccc/'
     | '/_authenticated/help-center/'
+    | '/_authenticated/links/'
+    | '/_authenticated/osce/'
+    | '/_authenticated/pec/'
+    | '/_authenticated/pgy/'
+    | '/_authenticated/research/'
+    | '/_authenticated/rotation/'
     | '/_authenticated/settings/'
-    | '/_authenticated/tasks/'
-    | '/_authenticated/users/'
+    | '/_authenticated/simulation/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -423,18 +474,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedSettingsRouteRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/users/': {
-      id: '/_authenticated/users/'
-      path: '/users'
-      fullPath: '/users/'
-      preLoaderRoute: typeof AuthenticatedUsersIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/tasks/': {
-      id: '/_authenticated/tasks/'
-      path: '/tasks'
-      fullPath: '/tasks/'
-      preLoaderRoute: typeof AuthenticatedTasksIndexRouteImport
+    '/_authenticated/simulation/': {
+      id: '/_authenticated/simulation/'
+      path: '/simulation'
+      fullPath: '/simulation/'
+      preLoaderRoute: typeof AuthenticatedSimulationIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/settings/': {
@@ -444,6 +488,48 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedSettingsIndexRouteImport
       parentRoute: typeof AuthenticatedSettingsRouteRoute
     }
+    '/_authenticated/rotation/': {
+      id: '/_authenticated/rotation/'
+      path: '/rotation'
+      fullPath: '/rotation/'
+      preLoaderRoute: typeof AuthenticatedRotationIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/research/': {
+      id: '/_authenticated/research/'
+      path: '/research'
+      fullPath: '/research/'
+      preLoaderRoute: typeof AuthenticatedResearchIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/pgy/': {
+      id: '/_authenticated/pgy/'
+      path: '/pgy'
+      fullPath: '/pgy/'
+      preLoaderRoute: typeof AuthenticatedPgyIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/pec/': {
+      id: '/_authenticated/pec/'
+      path: '/pec'
+      fullPath: '/pec/'
+      preLoaderRoute: typeof AuthenticatedPecIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/osce/': {
+      id: '/_authenticated/osce/'
+      path: '/osce'
+      fullPath: '/osce/'
+      preLoaderRoute: typeof AuthenticatedOsceIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
+    '/_authenticated/links/': {
+      id: '/_authenticated/links/'
+      path: '/links'
+      fullPath: '/links/'
+      preLoaderRoute: typeof AuthenticatedLinksIndexRouteImport
+      parentRoute: typeof AuthenticatedRouteRoute
+    }
     '/_authenticated/help-center/': {
       id: '/_authenticated/help-center/'
       path: '/help-center'
@@ -451,18 +537,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedHelpCenterIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
-    '/_authenticated/chats/': {
-      id: '/_authenticated/chats/'
-      path: '/chats'
-      fullPath: '/chats/'
-      preLoaderRoute: typeof AuthenticatedChatsIndexRouteImport
-      parentRoute: typeof AuthenticatedRouteRoute
-    }
-    '/_authenticated/apps/': {
-      id: '/_authenticated/apps/'
-      path: '/apps'
-      fullPath: '/apps/'
-      preLoaderRoute: typeof AuthenticatedAppsIndexRouteImport
+    '/_authenticated/ccc/': {
+      id: '/_authenticated/ccc/'
+      path: '/ccc'
+      fullPath: '/ccc/'
+      preLoaderRoute: typeof AuthenticatedCccIndexRouteImport
       parentRoute: typeof AuthenticatedRouteRoute
     }
     '/_authenticated/settings/notifications': {
@@ -530,22 +609,30 @@ interface AuthenticatedRouteRouteChildren {
   AuthenticatedSettingsRouteRoute: typeof AuthenticatedSettingsRouteRouteWithChildren
   AuthenticatedIndexRoute: typeof AuthenticatedIndexRoute
   AuthenticatedErrorsErrorRoute: typeof AuthenticatedErrorsErrorRoute
-  AuthenticatedAppsIndexRoute: typeof AuthenticatedAppsIndexRoute
-  AuthenticatedChatsIndexRoute: typeof AuthenticatedChatsIndexRoute
+  AuthenticatedCccIndexRoute: typeof AuthenticatedCccIndexRoute
   AuthenticatedHelpCenterIndexRoute: typeof AuthenticatedHelpCenterIndexRoute
-  AuthenticatedTasksIndexRoute: typeof AuthenticatedTasksIndexRoute
-  AuthenticatedUsersIndexRoute: typeof AuthenticatedUsersIndexRoute
+  AuthenticatedLinksIndexRoute: typeof AuthenticatedLinksIndexRoute
+  AuthenticatedOsceIndexRoute: typeof AuthenticatedOsceIndexRoute
+  AuthenticatedPecIndexRoute: typeof AuthenticatedPecIndexRoute
+  AuthenticatedPgyIndexRoute: typeof AuthenticatedPgyIndexRoute
+  AuthenticatedResearchIndexRoute: typeof AuthenticatedResearchIndexRoute
+  AuthenticatedRotationIndexRoute: typeof AuthenticatedRotationIndexRoute
+  AuthenticatedSimulationIndexRoute: typeof AuthenticatedSimulationIndexRoute
 }
 
 const AuthenticatedRouteRouteChildren: AuthenticatedRouteRouteChildren = {
   AuthenticatedSettingsRouteRoute: AuthenticatedSettingsRouteRouteWithChildren,
   AuthenticatedIndexRoute: AuthenticatedIndexRoute,
   AuthenticatedErrorsErrorRoute: AuthenticatedErrorsErrorRoute,
-  AuthenticatedAppsIndexRoute: AuthenticatedAppsIndexRoute,
-  AuthenticatedChatsIndexRoute: AuthenticatedChatsIndexRoute,
+  AuthenticatedCccIndexRoute: AuthenticatedCccIndexRoute,
   AuthenticatedHelpCenterIndexRoute: AuthenticatedHelpCenterIndexRoute,
-  AuthenticatedTasksIndexRoute: AuthenticatedTasksIndexRoute,
-  AuthenticatedUsersIndexRoute: AuthenticatedUsersIndexRoute,
+  AuthenticatedLinksIndexRoute: AuthenticatedLinksIndexRoute,
+  AuthenticatedOsceIndexRoute: AuthenticatedOsceIndexRoute,
+  AuthenticatedPecIndexRoute: AuthenticatedPecIndexRoute,
+  AuthenticatedPgyIndexRoute: AuthenticatedPgyIndexRoute,
+  AuthenticatedResearchIndexRoute: AuthenticatedResearchIndexRoute,
+  AuthenticatedRotationIndexRoute: AuthenticatedRotationIndexRoute,
+  AuthenticatedSimulationIndexRoute: AuthenticatedSimulationIndexRoute,
 }
 
 const AuthenticatedRouteRouteWithChildren =
